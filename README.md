@@ -70,8 +70,8 @@ Danh bạ mở các MCP server giúp trợ lý AI như Claude, ChatGPT và Curso
 
 ## Pháp luật & nhà nước
 
-- [**Vietnam Companies & Tenders**](https://github.com/TheCompanyAtlas/vietnam-company-tenders-mcp) `chính hãng` `qua URL` - Tra doanh nghiệp theo tên hoặc mã số thuế, và gói thầu trên hệ thống đấu thầu quốc gia. [Chi tiết](https://vn-mcp-production.up.railway.app/servers/vietnam-company-tenders)
 - [**Dịch Vụ Công MCP**](https://github.com/phake-studio/mcp-dichvucong) `cài trên máy` - Tra trạng thái hồ sơ trên Cổng Dịch vụ công. [Chi tiết](https://vn-mcp-production.up.railway.app/servers/mcp-dichvucong)
+- [**Vietnam Companies & Tenders**](https://github.com/TheCompanyAtlas/vietnam-company-tenders-mcp) `qua URL` - Tra doanh nghiệp theo tên hoặc mã số thuế, và gói thầu trên hệ thống đấu thầu quốc gia. [Chi tiết](https://vn-mcp-production.up.railway.app/servers/vietnam-company-tenders)
 - [**Vietnam Law (Pipeworx)**](https://github.com/pipeworx-io/mcp-vietnam-law) `máy hoặc URL` - Tìm văn bản pháp luật trên Cổng thông tin Chính phủ và lấy nội dung từng điều. [Chi tiết](https://vn-mcp-production.up.railway.app/servers/mcp-vietnam-law)
 - [**vnadvise**](https://github.com/henryph24/vnadvise-mcp) `cài trên máy` - Tìm kiếm chỉ đọc trên khoảng 101.700 văn bản pháp luật Việt Nam. [Chi tiết](https://vn-mcp-production.up.railway.app/servers/vnadvise-mcp)
 
