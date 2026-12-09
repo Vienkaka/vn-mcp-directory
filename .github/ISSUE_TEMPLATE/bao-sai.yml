@@ -1,0 +1,31 @@
+name: Báo thông tin sai
+description: Mô tả sai, link hỏng, dự án đã ngừng hoặc không an toàn.
+title: "[Báo sai] "
+labels: ["báo sai"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Mục trong danh bạ
+      description: Tên file trong registry/ hoặc link trang chi tiết trên website.
+      placeholder: sepay-mcp
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Vấn đề
+      options:
+        - Mô tả hoặc thông tin sai
+        - Link hỏng
+        - Dự án đã ngừng phát triển
+        - Nghi ngờ không an toàn hoặc lừa đảo
+        - Khác
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Chi tiết
+    validations:
+      required: true

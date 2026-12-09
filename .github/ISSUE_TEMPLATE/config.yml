@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Thêm MCP server bằng form (tạo Pull Request)
+    url: https://vn-mcp-production.up.railway.app/contribute
+    about: Form kiểm tra dữ liệu và tạo sẵn file YAML cho bạn.
+  - name: Xem danh bạ trên website
+    url: https://vn-mcp-production.up.railway.app
+    about: Tìm kiếm và lọc theo danh mục.

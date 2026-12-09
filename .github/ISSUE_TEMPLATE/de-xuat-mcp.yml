@@ -1,0 +1,38 @@
+name: Đề xuất MCP server
+description: Không quen GitHub? Gửi link, người duy trì sẽ thêm vào danh bạ giúp bạn.
+title: "[Đề xuất] "
+labels: ["đề xuất"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn! Nếu quen GitHub, cách nhanh nhất là [điền form trên website](https://vn-mcp-production.up.railway.app/contribute) để mở Pull Request trực tiếp.
+  - type: input
+    id: repository
+    attributes:
+      label: Link repo hoặc tài liệu
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Tên MCP server
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Server này làm được gì?
+      description: Một hai câu, tiếng Việt. Dịch vụ Việt Nam nào được kết nối?
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Bạn là
+      options:
+        - Tác giả của server này
+        - Người dùng, thấy hay nên giới thiệu
+    validations:
+      required: true

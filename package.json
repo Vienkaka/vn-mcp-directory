@@ -4,7 +4,9 @@
   "type": "module",
   "description": "Danh bạ MCP server cho dịch vụ Việt Nam",
   "scripts": {
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "readme": "node scripts/build-readme.mjs",
+    "check-links": "node scripts/check-links.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -12,5 +14,6 @@
   "dependencies": {
     "yaml": "2.9.1",
     "zod": "4.6.7"
-  }
+  },
+  "license": "CC0-1.0"
 }
