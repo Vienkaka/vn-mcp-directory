@@ -1,0 +1,15 @@
+name: 'sepay-mcp'
+description: 'Đọc giao dịch ngân hàng qua SePay, đối soát đơn hàng, tạo mã VietQR và đơn tài khoản ảo.'
+category: payments
+repository: https://github.com/QDuyPhan/sepay-mcp
+author: 'QDuyPhan'
+official: false
+transport: both
+install: 'go install github.com/QDuyPhan/sepay-mcp@latest'
+language: Go
+tools:
+  - list_transactions
+  - reconcile_orders
+  - create_payment_qr
+  - create_va_order
+addedAt: '2026-12-08'

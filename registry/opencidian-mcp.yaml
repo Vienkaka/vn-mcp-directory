@@ -1,0 +1,15 @@
+name: 'OpenCidian'
+description: 'Từ điển Hán Việt mở: âm Hán Việt, pinyin, phân tích chữ và chú giải văn bản.'
+category: language
+repository: https://github.com/OpenCidian/opencidian-mcp
+author: 'OpenCidian'
+official: true
+transport: http
+language: TypeScript
+license: MIT
+tools:
+  - lookup
+  - get_character
+  - search_meaning
+  - annotate_text
+addedAt: '2026-12-08'

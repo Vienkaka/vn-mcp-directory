@@ -1,0 +1,20 @@
+name: 'vn-mcp'
+description: 'Kết nối trợ lý AI với PayOS, VNPay, MoMo và Zalo OA/ZNS: tạo link thanh toán, tra giao dịch, gửi tin ZNS. Có bản hosted, đăng ký là dùng.'
+category: payments
+repository: https://github.com/Vienkaka/vn-mcp
+homepage: https://vn-mcp-production.up.railway.app
+author: 'Vienkaka'
+official: false
+transport: both
+language: TypeScript
+tools:
+  - payos_create_payment_link
+  - vnpay_create_payment_url
+  - momo_create_payment
+  - zalo_zns_send
+hosted:
+  - payos
+  - vnpay
+  - momo
+  - zalo
+addedAt: '2026-12-08'

@@ -1,0 +1,15 @@
+name: 'Vietnam Address'
+description: 'Chuyển địa chỉ cũ sang cấu trúc 34 tỉnh thành năm 2025, chạy offline.'
+category: data-utilities
+repository: https://github.com/amItuff/vietnam-address-mcp
+author: 'amItuff'
+official: false
+transport: stdio
+install: 'claude mcp add vietnam-address -- npx -y vietnam-address-mcp'
+language: TypeScript
+license: MIT
+tools:
+  - normalize_address
+  - convert_legacy_address
+  - search_units
+addedAt: '2026-12-08'

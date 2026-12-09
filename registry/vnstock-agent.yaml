@@ -1,0 +1,15 @@
+name: 'vnstock-agent'
+description: 'Dữ liệu chứng khoán, tỷ giá, crypto và quỹ Việt Nam qua thư viện vnstock (cần API key).'
+category: finance-markets
+repository: https://github.com/mrgoonie/vnstock-agent
+author: 'mrgoonie'
+official: false
+transport: both
+install: 'pip install vnstock-agent'
+language: Python
+tools:
+  - stock_history
+  - company_overview
+  - financial_ratio
+  - trading_price_board
+addedAt: '2026-12-08'

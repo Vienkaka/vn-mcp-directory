@@ -1,0 +1,16 @@
+name: 'Haravan MCP'
+description: 'Quản lý cửa hàng Haravan với 70 tool: đơn hàng, sản phẩm, khách hàng, tồn kho và phân nhóm khách RFM.'
+category: ecommerce
+repository: https://github.com/pluginmd/Haravan-MCP
+author: 'pluginmd'
+official: false
+transport: both
+install: 'npx -y haravan-mcp mcp -t <access_token>'
+language: TypeScript
+license: Apache-2.0
+tools:
+  - hrv_orders_summary
+  - hrv_top_products
+  - hrv_customer_segments
+  - hrv_inventory_health
+addedAt: '2026-12-08'

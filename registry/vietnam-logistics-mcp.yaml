@@ -1,0 +1,16 @@
+name: 'Vietnam Logistics MCP (GHN)'
+description: 'Giao Hàng Nhanh: tra đơn, theo dõi nhiều đơn, tính phí ship, tra mã quận huyện phường xã.'
+category: logistics
+repository: https://github.com/KTC81/vietnam-logistics-mcp
+author: 'KTC81'
+official: false
+transport: stdio
+install: 'npx -y vietnam-logistics-mcp'
+language: TypeScript
+license: MIT
+tools:
+  - ghn_get_order_detail
+  - ghn_track_multi
+  - ghn_get_fee
+  - ghn_get_districts_wards
+addedAt: '2026-12-08'

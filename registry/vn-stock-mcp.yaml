@@ -1,0 +1,14 @@
+name: 'vn-stock-mcp'
+description: '25 tool phân tích cổ phiếu HOSE, HNX, UPCOM: định giá, dòng tiền khối ngoại, rủi ro, nhật ký giao dịch.'
+category: finance-markets
+repository: https://github.com/qngoprezzee/vn-stock-mcp
+author: 'qngoprezzee'
+official: false
+transport: stdio
+language: Python
+tools:
+  - get_stock_overview
+  - get_foreign_flow
+  - get_dcf_valuation
+  - stress_test_portfolio
+addedAt: '2026-12-08'

@@ -1,0 +1,15 @@
+name: 'Zalo OA/ZNS MCP (nhminhhh)'
+description: 'Làm việc với Zalo Official Account và ZNS qua API OAuth v4 chính thức: thông tin OA, người quan tâm, hội thoại, bài viết.'
+category: messaging
+repository: https://github.com/nhminhhh/zalo-mcp
+author: 'nhminhhh'
+official: false
+transport: stdio
+language: TypeScript
+license: MIT
+tools:
+  - zalo_get_oa_info
+  - zalo_get_followers
+  - zalo_get_conversation
+  - zalo_create_article
+addedAt: '2026-12-08'

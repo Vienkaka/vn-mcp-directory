@@ -1,0 +1,16 @@
+{
+  "name": "vn-mcp-directory",
+  "private": true,
+  "type": "module",
+  "description": "Danh bạ MCP server cho dịch vụ Việt Nam",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}

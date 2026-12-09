@@ -1,0 +1,14 @@
+name: 'vietqr-mcp-toolkit'
+description: 'Tạo link thanh toán VietQR chuẩn NAPAS và hoá đơn HTML có mã QR để in, không cần thư viện ngoài.'
+category: payments
+repository: https://github.com/tranhoangtu-it/vietqr-mcp-toolkit
+author: 'tranhoangtu-it'
+official: false
+transport: stdio
+language: Python
+license: MIT
+tools:
+  - generate_vietqr_payment_url
+  - generate_freelance_invoice_html
+  - list_supported_vietnam_banks
+addedAt: '2026-12-08'

@@ -1,0 +1,16 @@
+name: 'Vietnam Tax MCP'
+description: 'Tra cứu văn bản luật thuế, tính thuế GTGT, thuế hộ kinh doanh và hạn nộp tờ khai.'
+category: invoice-tax
+repository: https://github.com/NTP-996/Vietnam-tax-mcp
+author: 'NTP-996'
+official: false
+transport: http
+install: 'make run && claude mcp add --transport http tax-law-vn http://localhost:8090/mcp'
+language: Go
+license: MIT
+tools:
+  - tra_cuu_van_ban
+  - doc_dieu_khoan
+  - tinh_thue_gtgt
+  - han_nop
+addedAt: '2026-12-08'

@@ -1,0 +1,16 @@
+name: 'zalo-agent-cli'
+description: 'CLI tự động hoá Zalo có sẵn MCP server: đọc và gửi tin, tìm hội thoại. Tài khoản cá nhân dùng thư viện không chính thức zca-js; OA dùng API chính thức.'
+category: messaging
+repository: https://github.com/PhucMPham/zalo-agent-cli
+author: 'PhucMPham'
+official: false
+transport: both
+install: 'npm install -g zalo-agent-cli && claude mcp add zalo -- zalo-agent mcp start'
+language: JavaScript
+license: MIT
+tools:
+  - get_messages
+  - send_message
+  - list_threads
+  - search_threads
+addedAt: '2026-12-08'

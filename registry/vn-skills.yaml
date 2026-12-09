@@ -1,0 +1,16 @@
+name: 'vn-skills'
+description: 'Tiện ích Việt Nam: tạo VietQR, đổi địa chỉ sang 34 tỉnh mới, kiểm tra mã số thuế và CCCD, đọc số thành chữ, lịch âm.'
+category: data-utilities
+repository: https://github.com/beiryu/vn-skills
+author: 'beiryu'
+official: false
+transport: stdio
+install: 'claude mcp add vn-skills -- npx -y @vn-skills/mcp'
+language: TypeScript
+license: MIT
+tools:
+  - vietqr_build
+  - vn_address_convert
+  - vn_tax_id_validate
+  - vn_id_parse
+addedAt: '2026-12-08'

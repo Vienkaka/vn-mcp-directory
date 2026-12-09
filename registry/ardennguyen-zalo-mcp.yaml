@@ -1,0 +1,15 @@
+name: 'Zalo MCP (ardennguyen)'
+description: 'Gói cài sẵn MCP server của zalo-agent-cli, cho tài khoản Zalo cá nhân và OA.'
+category: messaging
+repository: https://github.com/ardennguyen/zalo-mcp
+author: 'ardennguyen'
+official: false
+transport: both
+install: 'npm install -g @ardennguyen/zalo-mcp'
+language: JavaScript
+tools:
+  - zalo_send_message
+  - zalo_get_messages
+  - zalo_list_threads
+  - zalo_group
+addedAt: '2026-12-08'

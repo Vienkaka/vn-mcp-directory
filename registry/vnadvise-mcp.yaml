@@ -1,0 +1,14 @@
+name: 'vnadvise'
+description: 'Tìm kiếm chỉ đọc trên khoảng 101.700 văn bản pháp luật Việt Nam.'
+category: legal-government
+repository: https://github.com/henryph24/vnadvise-mcp
+author: 'henryph24'
+official: false
+transport: stdio
+language: Python
+license: MIT
+tools:
+  - search_vietnamese_law
+  - lookup_legal_document
+  - corpus_profile
+addedAt: '2026-12-08'

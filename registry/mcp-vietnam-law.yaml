@@ -1,0 +1,14 @@
+name: 'Vietnam Law (Pipeworx)'
+description: 'Tìm văn bản pháp luật trên Cổng thông tin Chính phủ và lấy nội dung từng điều.'
+category: legal-government
+repository: https://github.com/pipeworx-io/mcp-vietnam-law
+author: 'Pipeworx'
+official: false
+transport: both
+remoteUrl: https://gateway.pipeworx.io/vietnam-law/mcp
+language: JavaScript
+license: MIT
+tools:
+  - vn_law_search
+  - vn_law_get
+addedAt: '2026-12-08'

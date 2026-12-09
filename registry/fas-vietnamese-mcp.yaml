@@ -1,0 +1,16 @@
+name: 'FAS Vietnamese'
+description: 'Dịch sang tiếng Việt, kiểm tra và chấm điểm bản dịch theo bộ quy tắc có trích dẫn (một số tool miễn phí).'
+category: language
+repository: https://github.com/faslocalize/fas-vietnamese-mcp
+author: 'FAS Localize'
+official: true
+transport: both
+install: 'npx -y @faslocalize/mcp'
+language: TypeScript
+license: MIT
+tools:
+  - translate_to_vietnamese
+  - audit_translation
+  - score_translation
+  - list_rules
+addedAt: '2026-12-08'

@@ -1,0 +1,15 @@
+name: 'ZaloDesk MCP'
+description: 'Đọc, tìm và trả lời tin nhắn Zalo cá nhân và Zalo OA thông qua ZaloDesk.'
+category: messaging
+repository: https://github.com/zalodesk/zalodesk-mcp
+author: 'ZaloDesk'
+official: true
+transport: http
+remoteUrl: https://app.zalodesk.com/api/mcp
+license: MIT
+tools:
+  - list_conversations
+  - read_messages
+  - search_messages
+  - send_message
+addedAt: '2026-12-08'

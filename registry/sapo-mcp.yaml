@@ -1,0 +1,16 @@
+name: 'Sapo MCP'
+description: 'Kết nối Sapo.vn (POS và bán hàng online) với 105 tool chia theo 4 chế độ.'
+category: ecommerce
+repository: https://github.com/nguyennguyenit/Sapo-MCP
+author: 'nguyennguyenit'
+official: false
+transport: both
+install: 'npx -y sapo-mcp --mode=pos-online'
+language: TypeScript
+license: MIT
+tools:
+  - count_orders
+  - cancel_order
+  - adjust_inventory_level
+  - cashflow_summary
+addedAt: '2026-12-08'

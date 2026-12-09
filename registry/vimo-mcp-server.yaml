@@ -1,0 +1,15 @@
+name: 'Vimo (Cú Thông Thái)'
+description: 'Tra cứu cổ phiếu, tính thuế thu nhập cá nhân và kiểm tra rủi ro mã số thuế nhà cung cấp, qua máy chủ của Cú Thông Thái.'
+category: finance-markets
+repository: https://github.com/cuthongthai-vn/vimo-mcp-server
+author: 'Cú Thông Thái'
+official: true
+transport: both
+install: 'npx -y github:cuthongthai-vn/vimo-mcp-server'
+language: JavaScript
+license: MIT
+tools:
+  - finance__search_stocks
+  - tax__calculate_tncn
+  - tax__verify_supplier_mst
+addedAt: '2026-12-08'

@@ -1,0 +1,13 @@
+name: 'Dịch Vụ Công MCP'
+description: 'Tra trạng thái hồ sơ trên Cổng Dịch vụ công.'
+category: legal-government
+repository: https://github.com/phake-studio/mcp-dichvucong
+author: 'Phake Studio'
+official: false
+transport: stdio
+install: 'npx -y @phakestudio/mcp-dichvucong'
+language: TypeScript
+license: MIT
+tools:
+  - get_briefcase_status
+addedAt: '2026-12-08'

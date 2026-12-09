@@ -1,0 +1,13 @@
+name: 'KiotViet MCP'
+description: 'Truy cập KiotViet Public API: sản phẩm, khách hàng, đơn hàng, chi nhánh và nhóm khách.'
+category: ecommerce
+repository: https://github.com/haudnn/kiotviet-mcp
+author: 'haudnn'
+official: false
+transport: both
+language: TypeScript
+tools:
+  - kiotviet_categories_list
+  - kiotviet_branches_list
+  - kiotviet_customer_groups_list
+addedAt: '2026-12-08'

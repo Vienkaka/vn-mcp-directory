@@ -1,0 +1,13 @@
+name: 'Vietnam Companies & Tenders'
+description: 'Tra doanh nghiệp theo tên hoặc mã số thuế, và gói thầu trên hệ thống đấu thầu quốc gia.'
+category: legal-government
+repository: https://github.com/TheCompanyAtlas/vietnam-company-tenders-mcp
+author: 'The Company Atlas'
+official: true
+transport: http
+remoteUrl: https://thecompanyatlas.com/mcp/vn
+tools:
+  - Vietnam_search_companies
+  - Vietnam_get_company
+  - Vietnam_list_tenders
+addedAt: '2026-12-08'

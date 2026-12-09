@@ -1,0 +1,16 @@
+name: 'SSI Stock MCP'
+description: 'Giá cổ phiếu trong ngày và theo ngày từ SSI FastConnect API.'
+category: finance-markets
+repository: https://github.com/archiephan78/ssi-stock-mcp-server
+author: 'archiephan78'
+official: false
+transport: stdio
+install: 'npx -y @smithery/cli install @archiephan78/ssi-stock-mcp-server --client claude'
+language: Python
+license: Apache-2.0
+tools:
+  - get_securities_list
+  - get_daily_ohlc
+  - get_intraday_ohlc
+  - get_stock_price
+addedAt: '2026-12-08'

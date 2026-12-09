@@ -1,0 +1,14 @@
+name: 'Nhanh.vn MCP'
+description: 'Kết nối trợ lý AI với API bán hàng Nhanh.vn: đơn hàng, doanh thu, sản phẩm bán chạy, tồn kho.'
+category: ecommerce
+repository: https://github.com/Junokyo/nhanh-mcp
+author: 'Junokyo'
+official: false
+transport: stdio
+language: JavaScript
+tools:
+  - get_orders
+  - get_revenue_report
+  - get_top_products
+  - get_inventory
+addedAt: '2026-12-08'

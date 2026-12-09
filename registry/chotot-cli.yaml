@@ -1,0 +1,16 @@
+name: 'chotot-cli'
+description: 'CLI và MCP server cho Chợ Tốt: tìm tin đăng, xem chi tiết, phân tích giá theo khu vực.'
+category: ecommerce
+repository: https://github.com/vecyang1/chotot-cli
+author: 'vecyang1'
+official: false
+transport: stdio
+install: 'pipx install chotot-cli'
+language: Python
+license: AGPL-3.0
+tools:
+  - chotot_search
+  - chotot_get_listing
+  - chotot_analyze_prices
+  - chotot_list_regions
+addedAt: '2026-12-08'

@@ -1,0 +1,16 @@
+name: 'agentpay-vn'
+description: 'Tạo yêu cầu thanh toán VietQR và kiểm tra tiền về cho agent AI, qua dịch vụ AgentPay của tác giả.'
+category: payments
+repository: https://github.com/phuocdu/agentpay-vn
+author: 'phuocdu'
+official: false
+transport: stdio
+install: 'pip install agentpay-vn'
+language: Python
+license: MIT
+tools:
+  - create_payment_request
+  - check_payment
+  - await_settlement
+  - list_recent_payments
+addedAt: '2026-12-08'

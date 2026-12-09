@@ -1,0 +1,16 @@
+name: 'vnstock MCP server'
+description: 'Bọc thư viện vnstock: hồ sơ doanh nghiệp, báo cáo tài chính, quỹ, giá vàng và tỷ giá.'
+category: finance-markets
+repository: https://github.com/MaoBui2907/vnstock-mcp-server
+author: 'MaoBui2907'
+official: false
+transport: both
+install: 'pip install vnstock-mcp-server'
+language: Python
+license: MIT
+tools:
+  - get_company_overview
+  - get_income_statements
+  - get_gold_price
+  - get_exchange_rate
+addedAt: '2026-12-08'

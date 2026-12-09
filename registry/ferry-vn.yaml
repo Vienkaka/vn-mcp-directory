@@ -1,0 +1,16 @@
+name: 'Ferry VN'
+description: 'Lịch tàu cao tốc, sơ đồ ghế, giá vé và đặt vé tàu biển tại Việt Nam.'
+category: logistics
+repository: https://github.com/ferry-vn/ferry-sdk
+author: 'Ferry VN'
+official: true
+transport: stdio
+install: 'claude mcp add ferryvn -e FERRY_API_KEY=<key> -- npx -y @ferryvn/mcp'
+language: TypeScript
+license: Apache-2.0
+tools:
+  - get_voyage_calendar
+  - get_seat_map
+  - get_route_prices
+  - create_booking
+addedAt: '2026-12-08'
