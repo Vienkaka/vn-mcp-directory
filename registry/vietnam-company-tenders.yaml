@@ -3,7 +3,7 @@ description: 'Tra doanh nghiệp theo tên hoặc mã số thuế, và gói th�
 category: legal-government
 repository: https://github.com/TheCompanyAtlas/vietnam-company-tenders-mcp
 author: 'The Company Atlas'
-official: true
+official: false
 transport: http
 remoteUrl: https://thecompanyatlas.com/mcp/vn
 tools:
